@@ -1,0 +1,12 @@
+{
+  "name": "gitlab-docker-ec2-demo",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"No tests yet\""
+  },
+  "dependencies": {
+    "http": "0.0.1-security"
+  }
+}
