@@ -10,6 +10,8 @@ build_image:
   image: docker:24.0.5
   services:
     - docker:24.0.5-dind
+  variables:
+    IMAGE_NAME: "registry.gitlab.com/imtiazahmed801/gitlab-docker-ec2-demo:latest"
   before_script:
     - echo "$CI_REGISTRY_PASSWORD" | docker login -u "$CI_REGISTRY_USER" --password-stdin "$CI_REGISTRY"
   script:
@@ -21,6 +23,8 @@ build_image:
 deploy_to_ec2:
   stage: deploy
   image: alpine:latest
+  variables: 
+    IMAGE_NAME: "registry.gitlab.com/imtiazahmed801/gitlab-docker-ec2-demo:latest"
   before_script:
       - apk add --no-cache openssh-client docker-cli
       - eval $(ssh-agent -s)
@@ -37,4 +41,3 @@ deploy_to_ec2:
       - main
   needs:
       - build_image
-  
