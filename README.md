@@ -57,3 +57,7 @@ Developer Push → GitLab Repo
 - Zero manual steps after pushing code
 - Secure SSH deployment using GitLab CI variables
 - Clean, responsive landing page served via Node.js
+
+
+
+<img width="1270" height="1269" alt="Screenshot 2025-12-06 003625" src="https://github.com/user-attachments/assets/5627b21c-5a0b-4c5b-ab5d-1be88c26b9a7" />
